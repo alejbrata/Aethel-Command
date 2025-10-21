@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+.env
+.pytest_cache/
+
+# IDE
+.DS_Store
+.vscode/*
+!/.vscode/settings.json 
+
+# Logs and Data (Crucial para este proyecto)
+*.log
+/data/embeddings/* # No subir los grandes archivos binarios de embeddings
+/data/media/* # No subir archivos de audio o video generados (guardar en caché localmente)
+/data/vector_store/     # Si usas una base de datos vectorial local (ej. ChromaDB)
+
+# Build artifacts
+dist/
+build/
