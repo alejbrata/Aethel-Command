@@ -1,0 +1,21 @@
+# === CORE FRAMEWORK & SERVER ===
+fastapi
+uvicorn[standard]       # Servidor ASGI para ejecutar FastAPI
+
+# === MODELADO DE DATOS Y ESTADO ===
+pydantic                # Esencial para definir los modelos Agente y EstadoGlobal
+
+# === LLM y GESTIÓN DE API (Abstracción) ===
+openai                  # Para usar GPT-3.5/4o y Embeddings
+google-genai            # Para usar Gemini (Si utilizas ambas, es bueno tener la librería)
+python-dotenv           # Para cargar claves API de forma segura desde .env
+
+# === RAG (Retrieval-Augmented Generation) ===
+langchain               # O LangChain-core. Framework popular para orquestación de LLMs y RAG
+pypdf                   # Para leer y procesar los documentos de protocolos (PDFs)
+tiktoken                # Para el cálculo de tokens y gestión de costes
+# Nota: La base de datos vectorial (ej. chromadb, pinecone) se añade después de elegir la herramienta RAG.
+
+# === UTILIDADES ===
+tenacity                # Utilidad para reintentar llamadas API que fallan (¡muy útil en producción!)
+numpy                   # Fundamental para cualquier cálculo numérico (p.ej., la lógica del caos más compleja)
